@@ -6,17 +6,15 @@ ZC:
 E: 2025
 K:
 
-1: (G)Mám ráda (Em)kytky, (Am)mám ráda (D7)topoly,
-   (G)mám ráda (Em)hory, (Am)daleké (D7)obzory,
-   (G)líbí se mi (Em)navečer (Am)u ohně se (D7)hřát,
+1: (C)Mám ráda (Am)kytky, (Dm)mám ráda (G7)topoly,
+   (C)mám ráda (Am)hory, (Dm)daleké (G7)obzory,
+   (C)líbí se mi (Am)navečer (Dm)u ohně se (G7)hřát,
 
-R1: /: (G)Dumby džamby, (Em)dumby džamby, (Am)dumby džamby, (D7)dumby džamby. :/
+R: /: (C)Dumby džamby, (Am)dumby džamby, (Dm)dumby džamby, (G7)dumby džamby. :/
 
 2: I like the flowers, I like the daffodils,
    I like the mountains, I like the rolling hills,
    I like the fireplace, when the light is low.
-
-R2: /: Dum-di da-di, dum-di da-di, dum-di da-di, dum-di da-di. :/
 
 3: I like the ocean, I like the open sea,
    I like the forest, I like the bumblebees,

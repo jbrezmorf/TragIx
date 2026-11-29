@@ -6,7 +6,7 @@ ZC:
 E: 2025
 K:
 
-\sl{Capo 2}
+\sl{Capo 4}
 
 R1: Jsem prostě od přírody (G)skautka, jak má být, jak má být,
     čím to je, že mám (Am)velký apetit, apetit,
@@ -31,6 +31,6 @@ R2: Moje (G)rádkyně říkala, neboj se, malič(Am)ká - aha,
 3: Ráno mě budí zvonec, v břiše mi kručí,
    vedoucí rozcvičky, kliky mě mučí,
    po hygieně ranní, hned letím na snídani,
-   Kašlu vám na půst, vždyť skautky má bejt kus.
+   kašlu vám na půst, vždyť skautky má bejt kus.
 
 M: R2 + R1
