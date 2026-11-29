@@ -1,0 +1,24 @@
+% The cover sheet ships separately from the numbered book block.
+\ifdefined\SongbookWithCover
+\begingroup
+  \def\TopMargin{0pt}
+  \def\BottomMargin{14mm}
+  \PageLayout
+
+  % Vector artwork exported from the troop's ichthys_black.svg.
+  \saveimageresource width 23mm {../../common/ichthys-logo.pdf}
+  \setbox0=\hbox{\useimageresource\lastsavedimageresourceindex}
+  \def\CoverRule{%
+    \raise\dimexpr\ht0/2-.095mm\relax
+      \hbox{\vrule width 12mm height .19mm depth 0pt}%
+  }
+  \shipout\vbox to \vsize{%
+    \vfil
+    \hbox to \hPageSize{%
+      \hfil\CoverRule\kern3.5mm\copy0\kern3.5mm\CoverRule\hfil
+    }%
+  }
+  % Blank inside cover keeps the title on a right-hand page.
+  \shipout\vbox{}
+\endgroup
+\fi

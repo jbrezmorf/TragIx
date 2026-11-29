@@ -2,6 +2,7 @@
 .git
 __pycache__
 *.pdf
+!common/ichthys-logo.pdf
 *.ps
 *.log
 zdroje/

@@ -4,6 +4,7 @@ Build a songbook PDF from individual song source files.
 Usage (auto-detects Docker if luatex is not available locally):
 
     python build_songbook.py --variant nezboznej --edition 2025
+    python build_songbook.py --variant nezboznej --edition 2025 --with-cover
     python build_songbook.py --variant nezboznej --edition 2025 --duplex
     python build_songbook.py --variant nezboznej --edition 2025 --clean
     python build_songbook.py --variant nezboznej --edition 2025 --songs-only
@@ -222,7 +223,7 @@ def _expand_k_field(content):
     return "\n".join(lines)
 
 
-def prepare_build(songs, build_dir, version_string, starts, locked_pages):
+def prepare_build(songs, build_dir, version_string, starts, locked_pages, *, with_cover=False):
     """Sort songs, write .sng files, songbook.tex, songlist.tex,
     version.tex, and a convenience songlist_titles.txt into the build dir."""
     if not locked_pages:
@@ -250,9 +251,11 @@ def prepare_build(songs, build_dir, version_string, starts, locked_pages):
             titles_file.write(title + "\n")
 
     songbook_tex = build_dir / "songbook.tex"
-    layout = "\\def\\SupplementLayout{}\n" if starts else ""
+    preamble = "\\def\\SupplementLayout{}\n" if starts else ""
+    if with_cover:
+        preamble += "\\def\\SongbookWithCover{}\n"
     songbook_tex.write_text(
-        layout +
+        preamble +
         "\\input ../head.tex\n"
         "\\input songlist.tex\n"
         "\\input ../tail.tex\n",
@@ -452,6 +455,10 @@ def parse_args():
         help=f"Build all editions listed in {EDITIONS_FILE}.",
     )
     parser.add_argument(
+        "--with-cover", action="store_true",
+        help="Prepend the shared front cover and its blank reverse.",
+    )
+    parser.add_argument(
         "--duplex", action="store_true",
         help="Also produce an A5-on-A4 duplex PDF for print-shop delivery.",
     )
@@ -473,7 +480,8 @@ def parse_args():
     return args
 
 
-def build_one(variant, edition, version="0", duplex=False, clean=False, songs_only=False):
+def build_one(variant, edition, version="0", duplex=False, clean=False, songs_only=False,
+              *, with_cover=False):
     """Build a single variant+edition combination."""
     variant_dir = Path(variant)
     build_dir = variant_dir / "build"
@@ -498,7 +506,7 @@ def build_one(variant, edition, version="0", duplex=False, clean=False, songs_on
     print("Preparing build files...")
     set_czech_locale()
     ordered, starts, locked_pages = supplement_plan(variant_dir, edition, version, songs)
-    prepare_build(ordered, build_dir, version_string, starts, locked_pages)
+    prepare_build(ordered, build_dir, version_string, starts, locked_pages, with_cover=with_cover)
 
     if songs_only:
         print("Done (--songs-only).")
@@ -524,6 +532,12 @@ def build_one(variant, edition, version="0", duplex=False, clean=False, songs_on
 
 def main():
     args = parse_args()
+    build_options = {
+        "duplex": args.duplex,
+        "clean": args.clean,
+        "songs_only": args.songs_only,
+        "with_cover": args.with_cover,
+    }
 
     if args.all:
         editions = load_editions()
@@ -534,13 +548,13 @@ def main():
             print(f"\n{'='*60}")
             print(f"  Building {variant} {edition}.{version}")
             print(f"{'='*60}\n")
-            build_one(variant, edition, version, args.duplex, args.clean, args.songs_only)
+            build_one(variant, edition, version, **build_options)
     else:
         version = args.version if args.version is not None else _lookup_version(args.variant, args.edition)
         if not shutil.which("luatex") and not args.clean and not args.songs_only:
             docker_run(args)
             return
-        build_one(args.variant, args.edition, version, args.duplex, args.clean, args.songs_only)
+        build_one(args.variant, args.edition, version, **build_options)
 
 
 if __name__ == "__main__":

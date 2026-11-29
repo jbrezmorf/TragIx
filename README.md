@@ -67,10 +67,14 @@ Options:
 ```bash
 --all          Build all editions from current_editions.txt
 --version N    Preview a version of the selected edition
+--with-cover   Prepend the shared front cover and its blank reverse
 --duplex       Also produce an A5-on-A4 duplex PDF for the print shop
 --clean        Only clean the build directory, then exit
 --songs-only   Collect and write song files but do not compile the PDF
 ```
+
+By default, the PDF starts at the title page. `--with-cover` works for both
+variants and can be used with `--all`.
 
 ### Building without Docker
 
