@@ -46,6 +46,19 @@ Three columns: `variant edition version`.  The version appears on the
 title page (via generated `version.tex` → `\SongbookVersion`) and in
 the output PDF filename.  Bump version when rebuilding.
 
+## Nezbožnej changelog
+
+Update [Rozpracováno](nezboznej/CHANGELOG.md#rozpracováno) in the same change
+whenever an edit affects what people sing, play, read, or print in the red
+songbook. Use short, plain Czech. Name the songs and describe the specific
+lyric, chord, layout, or PDF change. For additions, removals, and title
+changes, verify the song lists against the editions being compared.
+
+Create version headings for printed or publicly released editions. Keep changes
+from working builds together under Rozpracováno. When they ship, summarize the
+net changes since the previous release in a new section and keep Rozpracováno
+for the next changes.
+
 ## Song file format
 
 Seven header fields in strict order (parsed by TeX `\getheader`):

@@ -4,7 +4,7 @@ TragIx = Tragoudi Ixtys = Zpívající Ryba
 
 ## Zpěvníky ke stažení
 
-- [Nezbožnej (červený) · aktuální PDF](https://github.com/pepa-husek/TragIx/releases/latest/download/nezboznej.pdf)
+- Nezbožnej (červený) · [aktuální PDF](https://github.com/pepa-husek/TragIx/releases/latest/download/nezboznej.pdf) · [co se změnilo](nezboznej/CHANGELOG.md)
 - [Zbožnej (zelený) · aktuální PDF](https://github.com/pepa-husek/TragIx/releases/latest/download/zboznej.pdf)
 - [Archiv vydání](https://github.com/pepa-husek/TragIx/releases)
 
