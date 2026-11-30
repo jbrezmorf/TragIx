@@ -1,4 +1,4 @@
-N: Chodím po Brodwayi
+N: Chodím po Broadwayi
 A: Americká lidová
 AC:
 Z:
@@ -6,10 +6,10 @@ ZC:
 E: 2007, 2012, 2025
 K:
 
-1: Chodím po (D)Brodwayi hladov sem a tam 
-   (D)chodím po Brodwayi hladov sem a (A7)tam, 
-   chodím po (D)Brod(D7)wayi, (G)po Brodwayi,
-   (D)po Brodwayi (A7)hladov sem a (D)tam. 
+1: Chodím po (D)Broadwayi hladov sem a tam 
+   (D)chodím po Broadwayi hladov sem a (A7)tam, 
+   chodím po (D)Broad(D7)wayi, (G)po Broadwayi,
+   (D)po Broadwayi (A7)hladov sem a (D)tam. 
 
 R: (D)Singi jau, jau, jupí jupí jau, 
    (D)singi jau jau jupí jupí (A7)jau

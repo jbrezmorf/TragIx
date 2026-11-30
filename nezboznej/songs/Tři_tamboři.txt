@@ -5,8 +5,8 @@ Z:
 ZC: 
 E: 2007
 K:
-{\sl !! Frd ma ratata bum, az nakonec?? Vysazej se spravne dva akordy nad
-        slabikou \uv{do}??}
+% {\sl !! Frd ma ratata bum, az nakonec?? Vysazej se spravne dva akordy nad
+%         slabikou \uv{do}??}
 
 1: (F)Tři tamboři šli kdysi z vojny (C)domů,
    tři tamboři šli kdysi z vojny domů

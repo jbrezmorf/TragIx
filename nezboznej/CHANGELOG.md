@@ -13,6 +13,14 @@ Změny od vydání 2025.3.
 - **Už to nenapravím** – u opakovaného „zadní otevřená“ se hrají akordy G a E7.
 - **Šurean** – doplněn kapodastr na 3. pražci.
 - **Přehled kytarových hmatů** – opraveny hmaty pro Fmaj a Am, doplněn hmat pro Hm7 s basem fis.
+- **Názvy písní** – opraveny názvy *Dva roky prázdnin* a *Chodím po Broadwayi*. Zápis „Broadwayi“ je opravený i v textu.
+- **Banána**, **Hudsonský šífy**, **Zatracenej život**, **Povídej** a **Trpasličí svatba** – opraveny zápisy „tramvaj“, „nepřekládal“, „zavětřil“, „po mně“ a „Mendelssohnka“.
+- **Marie** a **Antarktida** – doplněna mezera ve spojení „(k) tulení“ a upraven zápis „jak to, že“.
+- **Arizona**, **Co z tebe bude** a **Lokomotiva** – číslovky se píšou zvlášť jako „dvě stě“, „sto pěti“ a „sto padesáti“. V písních **Když mě brali za vojáka** a **Rodné údolí** je nově „na shledanou“.
+- **Take Me Home, Country Roads** – zapsáno „growing“ a doplněn člen „a“ ve spojení „I get a feeling“.
+- **Ukolébavka** – ve druhé sloce doplněno „se“ ve spojení „kéž by se vám to splnilo“.
+- **Písně ze starších vydání** – opraveny zápisy „Sklenici“ v *Lodi John B.*, „dřevorubců“ ve *Slabochu Benovi*, „Tichounce“ a „dobré vůle“ v *Bim Bam* a „abnormální“ v *Když je v Praze hic*.
+- **Další opravy ve starších písních** – ve *V buši* je opraveno jméno Jacques Cousteau a mezera za čárkou. V *Bossama s fousama* je opraveno „půl“ a v *Třech tambořích* je redakční poznámka převedená na komentář.
 
 ## 2025.3 oproti tištěné 2025.1
 

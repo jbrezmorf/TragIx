@@ -11,9 +11,9 @@ K:
    zakrát(C)ko bude mi všechno (F)cizí, 
 +   nespat(C)řím své (G)rodné údo(C)lí. 
 
-R: Já volám: (C)nashledanou, (F)nashledanou, 
-+   (C)nashledanou, (G)rodné údo(C)lí, 
-   já volám: (C)nashledanou, (F)nashledanou, 
+R: Já volám: (C)na shledanou, (F)na shledanou, 
++   (C)na shledanou, (G)rodné údo(C)lí, 
+   já volám: (C)na shledanou, (F)na shledanou, 
 +   (C)při vzpomínce (G)srdce zabo(C)lí. 
 
 2: Oči mé nevidí, jak se stmívá, 

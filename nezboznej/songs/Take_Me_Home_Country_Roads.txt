@@ -9,7 +9,7 @@ K:
 1: (D)Almost heaven (Hm) West Virginia
    (A)Blue Ridge Mountains, (G)Shenandoah (D)river
    (D)life is old there (Hm)older than the trees
-   (A)younger than the mountains, (G)blowing like a (D)breeze.
+   (A)younger than the mountains, (G)growing like a (D)breeze.
 
 R: Country (D)roads take me (A)home to the (Hm)place I be(G)long
    West Vir(D)ginia mountain (A)mamma take me (G)home country (D)roads.
@@ -21,5 +21,5 @@ R: Country (D)roads take me (A)home to the (Hm)place I be(G)long
 
 M: (Hm)I hear her (A)voice in the (D)morning hours she calls me
    the (G)radio re(D)minds me of my (A)home far away
-   And (Hm)driving down the (C)road I get (G)feeling that I (D)should
+   And (Hm)driving down the (C)road I get a (G)feeling that I (D)should
    have been home (A)yesterday, yester(A7)day.
