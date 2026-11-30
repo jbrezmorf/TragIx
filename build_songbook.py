@@ -12,6 +12,7 @@ Usage (auto-detects Docker if luatex is not available locally):
 """
 
 import argparse
+import json
 import locale
 import platform
 import re
@@ -21,6 +22,8 @@ import sys
 import tomllib
 from functools import cmp_to_key
 from pathlib import Path
+
+from scripts.song_placements import place_pdf, placement_path, read_geometry
 
 
 # ---------------------------------------------------------------------------
@@ -117,7 +120,7 @@ def supplement_plan(variant_dir, edition, version, songs):
     editions_dir = variant_dir / "editions"
     manifest = editions_dir / f"{edition}.toml"
     if not manifest.is_file():
-        return list(songs.values()), {}, {}
+        return list(songs), {}, {}
 
     def reject(message):
         raise SystemExit(f"{manifest}: {message}")
@@ -165,7 +168,7 @@ def supplement_plan(variant_dir, edition, version, songs):
     if unassigned:
         reject(f"Songs without a supplement: {', '.join(sorted(unassigned))}")
 
-    return [songs[name] for name in ordered], starts, locked_pages
+    return ordered, starts, locked_pages
 
 
 # ---------------------------------------------------------------------------
@@ -223,14 +226,19 @@ def _expand_k_field(content):
     return "\n".join(lines)
 
 
-def prepare_build(songs, build_dir, version_string, starts, locked_pages, *, with_cover=False):
+def prepare_build(songs, ordered, build_dir, version_string, starts, locked_pages,
+                  *, with_cover=False, tag_songs=False):
     """Sort songs, write .sng files, songbook.tex, songlist.tex,
     version.tex, and a convenience songlist_titles.txt into the build dir."""
     if not locked_pages:
-        songs = sorted(songs, key=cmp_to_key(lambda a, b: czech_compare(a[0], b[0])))
+        ordered = sorted(ordered, key=cmp_to_key(lambda a, b: czech_compare(songs[a][0], songs[b][0])))
 
     songs_dir = build_dir / "songs"
     songs_dir.mkdir(parents=True, exist_ok=True)
+    if tag_songs:
+        (build_dir / "layout-songs.json").write_text(json.dumps([
+            {"file": name, "title": songs[name][0]} for name in ordered
+        ], ensure_ascii=False), encoding="utf-8")
 
     src_path = build_dir / "songbook.src.txt"
     songlist_titles = build_dir / "songlist_titles.txt"
@@ -241,7 +249,8 @@ def prepare_build(songs, build_dir, version_string, starts, locked_pages, *, wit
         open(src_path, "w", encoding="utf-8") as src_file,
         open(songlist_titles, "w", encoding="utf-8") as titles_file,
     ):
-        for idx, (title, content) in enumerate(songs, 1):
+        for idx, name in enumerate(ordered, 1):
+            title, content = songs[name]
             safe_title = re.sub(r"[^\w\-]", "_", title, flags=re.UNICODE)
             safe_title = re.sub(r"_+", "_", safe_title).strip("_")
             filename = f"{idx:03d}_{safe_title}.sng"
@@ -252,6 +261,8 @@ def prepare_build(songs, build_dir, version_string, starts, locked_pages, *, wit
 
     songbook_tex = build_dir / "songbook.tex"
     preamble = "\\def\\SupplementLayout{}\n" if starts else ""
+    if tag_songs:
+        preamble += "\\def\\SongbookSpreadLayout{}\n"
     if with_cover:
         preamble += "\\def\\SongbookWithCover{}\n"
     songbook_tex.write_text(
@@ -384,7 +395,8 @@ def docker_run(args):
         for variant, _, _ in load_editions():
             cmd += ["-v", f"{cwd}/{variant}/build:/songbook/{variant}/build"]
     else:
-        cmd += ["-v", f"{cwd}/{args.variant}/build:/songbook/{args.variant}/build"]
+        directory = args.layout_directory if args.layout_preview else "build"
+        cmd += ["-v", f"{cwd}/{args.variant}/{directory}:/songbook/{args.variant}/{directory}"]
 
     cmd += [image] + sys.argv[1:]
 
@@ -470,6 +482,11 @@ def parse_args():
         "--songs-only", action="store_true",
         help="Collect and write song files but do not compile the PDF.",
     )
+    parser.add_argument(
+        "--layout-preview", action="store_true",
+        help="Write the layout preview PDF and geometry to layout-build/.",
+    )
+    parser.add_argument("--layout-directory", default="layout-build", help=argparse.SUPPRESS)
     args = parser.parse_args()
 
     if not args.all and (not args.variant or not args.edition):
@@ -477,14 +494,20 @@ def parse_args():
     if args.version is not None and (args.all or args.version < 0):
         parser.error("--version requires a single edition and a non-negative number.")
 
+    if args.layout_preview and (args.all or args.variant not in {"zboznej", "nezboznej"} or args.songs_only
+                                or args.clean or args.duplex):
+        parser.error("--layout-preview requires a single songbook PDF build.")
+    if not re.fullmatch(r"layout-build(?:-[a-z0-9_]+)?", args.layout_directory):
+        parser.error("Invalid layout preview directory name.")
+
     return args
 
 
 def build_one(variant, edition, version="0", duplex=False, clean=False, songs_only=False,
-              *, with_cover=False):
+              *, with_cover=False, layout_preview=False, layout_directory="layout-build"):
     """Build a single variant+edition combination."""
     variant_dir = Path(variant)
-    build_dir = variant_dir / "build"
+    build_dir = variant_dir / (layout_directory if layout_preview else "build")
     version_string = f"{edition}.{version}"
 
     # -- Clean ---------------------------------------------------------------
@@ -506,7 +529,10 @@ def build_one(variant, edition, version="0", duplex=False, clean=False, songs_on
     print("Preparing build files...")
     set_czech_locale()
     ordered, starts, locked_pages = supplement_plan(variant_dir, edition, version, songs)
-    prepare_build(ordered, build_dir, version_string, starts, locked_pages, with_cover=with_cover)
+    path = placement_path(variant_dir, edition)
+    use_placements = variant == "zboznej" and not layout_preview and not songs_only and path.is_file()
+    prepare_build(songs, ordered, build_dir, version_string, starts, locked_pages,
+                  with_cover=with_cover, tag_songs=layout_preview or use_placements)
 
     if songs_only:
         print("Done (--songs-only).")
@@ -520,7 +546,15 @@ def build_one(variant, edition, version="0", duplex=False, clean=False, songs_on
     raw_pdf = build_dir / "songbook.pdf"
     final_name = f"{variant}_{version_string}.pdf"
     final_pdf = build_dir / final_name
-    raw_pdf.rename(final_pdf)
+    if use_placements:
+        try:
+            song_names, pages = read_geometry(build_dir)
+            place_pdf(raw_pdf, final_pdf, song_names, pages, json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError) as error:
+            raise SystemExit(f"{path}: {error}") from error
+        raw_pdf.unlink()
+    else:
+        raw_pdf.rename(final_pdf)
     print(f"  Renamed to {final_pdf}")
 
     # -- Duplex (optional) ---------------------------------------------------
@@ -537,6 +571,8 @@ def main():
         "clean": args.clean,
         "songs_only": args.songs_only,
         "with_cover": args.with_cover,
+        "layout_preview": args.layout_preview,
+        "layout_directory": args.layout_directory,
     }
 
     if args.all:

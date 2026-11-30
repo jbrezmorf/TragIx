@@ -339,6 +339,16 @@
 \newif\ifclosingsection
 \newif\ifemptyright
 \newif\ifinsupplement
+\ifdefined\SongbookSpreadLayout
+  \newattribute\layoutsongattr
+  \newattribute\layoutheaderattr
+  \directlua{spread_layout = dofile('../../common/spread_layout.lua')}
+\fi
+\def\taglayoutpage#1#2#3{%
+  \ifdefined\SongbookSpreadLayout
+    \directlua{spread_layout.place(#1, \number#2, \number\dimexpr\TopMargin\relax,
+       \number\dimexpr\vPageSize\relax, \number\dimexpr#3\relax)}%
+  \fi}
 \ifdefined\SupplementLayout
   % The printed last spread uses invisible padding. Inspect the chosen page
   % box before adding its footer to distinguish padding from a continuation.
@@ -401,6 +411,7 @@
     \setbox6=\box255
   \fi
   \topsupplementpage6\vsize
+  \taglayoutpage{6}{\pagenum}{\InnerMargin}%
   \setbox4=\vbox{\copy2\vskip-\ht2\box6\MakePageNumRight}%
   \count0=\pagenum\shipout\box4
   \global\multiply\vsize by 2
@@ -433,6 +444,7 @@
   %left page
   {\advance\hoffset by \OuterMargin
    \offinterlineskip
+   \taglayoutpage{5}{\count1}{\OuterMargin}%
    % Content with invisible placeholder + absolute page number overlay
    \setbox3=\vbox{\copy1\vskip-\ht1\box5\MakePageNumLeft}
    \count0=\count1\shipout\box3}
@@ -448,6 +460,7 @@
   %right page
   {\advance\hoffset by \InnerMargin
    \offinterlineskip
+   \taglayoutpage{6}{\count2}{\InnerMargin}%
    % Content with invisible placeholder + absolute page number overlay
    \setbox4=\vbox{\copy2\vskip-\ht2\box6\MakePageNumRight}
    \count0=\count2\shipout\box4}
@@ -548,6 +561,10 @@
   \vbox\bgroup
   \begingroup
   \printsupplementheading
+  \ifdefined\SongbookSpreadLayout
+    \layoutsongattr=\numexpr\songnum+1\relax
+    \layoutheaderattr=1\relax
+  \fi
   \catcode`\^^M=13
   \parindent=\ParIndent
   \parskip=\ParSkip
@@ -593,6 +610,7 @@
 % #7 (K:) is passed through for conditional display.
 \gdef\getheader N:#1^^MA:#2^^MAC:#3^^MZ:#4^^MZC:#5^^ME:#6^^MK:#7^^M{%
    \MakeSongHeader{#1}{#2}{#3}{#4}{#5}{#7}%
+   \ifdefined\SongbookSpreadLayout\layoutheaderattr=0\relax\fi
    \beginsong}%
 % beginsong - setup environment
 \gdef\beginsong{%

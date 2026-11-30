@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Songbook layout editor</title>
+  <link rel="stylesheet" href="/editor.css">
+  <script type="module" src="/editor.js"></script>
+</head>
+<body>
+  <header>
+    <div class="toolbar">
+      <h1><strong id="book">Zbožnej</strong> <span id="edition"></span></h1>
+      <div class="navigation" aria-label="Spread navigation">
+        <button id="previous" type="button" aria-label="Previous spread">←</button>
+        <select id="spread" aria-label="Printed pages"></select>
+        <button id="next" type="button" aria-label="Next spread">→</button>
+      </div>
+      <div class="actions">
+        <button id="zoom" type="button">Fit width</button>
+        <a id="saved-pdf" href="/preview.pdf" target="_blank" rel="noopener">Open saved PDF</a>
+        <button id="download" type="button" hidden>Download editable PDF</button>
+        <button id="save" class="primary" type="button">Save layout</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="controls" aria-label="Layout controls">
+      <div class="control">
+        <label for="offset" id="offset-label">Vertical offset</label>
+        <div class="gap-controls">
+          <input id="offset" type="number" step="any" aria-describedby="gap-units">
+          <span id="gap-units">mm</span>
+          <button id="reset-song" type="button">Reset song</button>
+        </div>
+      </div>
+      <button id="reset" type="button">Reset spread</button>
+    </section>
+    <p class="instructions">Drag a song or nudge it with ↑ ↓. Lines that reach the bottom left continue on the right if there’s room.</p>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div id="pages" class="pages" aria-label="Facing pages"></div>
+  </main>
+</body>
+</html>

@@ -1,4 +1,7 @@
 */build/
+*/layout-build/
+*/layout-build-*/
+/output/
 .git
 __pycache__
 *.pdf

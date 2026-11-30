@@ -18,6 +18,9 @@ RUN apt-get update && apt-get install -y \
   ghostscript \
   && rm -rf /var/lib/apt/lists/*
 
+RUN apt-get update && apt-get install -y --no-install-recommends qpdf \
+  && rm -rf /var/lib/apt/lists/*
+
 RUN locale-gen cs_CZ.UTF-8 && update-locale LANG=cs_CZ.UTF-8
 ENV LANG=cs_CZ.UTF-8
 ENV LC_ALL=cs_CZ.UTF-8

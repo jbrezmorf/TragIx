@@ -6,6 +6,8 @@ Máte tištěný zpěvník z roku 2025? Opravy najdete v přehledu [vydání 202
 
 Změny od vydání 2025.3.
 
+- **Kopie PDF** – v editoru lze posunout skladby nebo přenést poslední řádky na protější stranu. Staženou kopii lze znovu otevřít v editoru.
+
 - **Přibyly 3 písně** – *Mám ráda kytky*, *Pletenka* a *Skautka, jak má být*. Dodatek z listopadu 2026 začíná na straně 146, kde dřív bylo jen číslo strany. Písně z dodatku jsou i v rejstříku.
 - **Obálka** – obálka se znakem Ichthys je samostatně. Volba `--with-cover` ji přidá na začátek PDF i s prázdnou vnitřní stranou.
 - **Strany písní** – při přípravě PDF se kontroluje, že všech 228 původních písní začíná na stejných stranách jako v tištěné 2025.1.

@@ -182,11 +182,57 @@ includes it.
 
 ## Overrides
 
+### Songbook layout editor
+
+From the repository root, open either active edition or a specific PDF.
+
+```powershell
+python -m scripts.edit_layout
+python -m scripts.edit_layout --variant nezboznej
+python -m scripts.edit_layout --pdf ".\output\pdf\nezboznej_2025.5-modified.pdf"
+```
+
+The first command opens the active Zbožnej draft. The second opens the active
+Nezbožnej edition. Both use a temporary LuaTeX build at startup. PDF copies
+downloaded from the editor carry the layout and its typeset base as embedded
+files. `--pdf` opens these copies directly, including after a rename. Opening
+an older TragIx PDF uses a matching build from the checkout and verifies the
+rendered pages and contents links. Keep the edition in an older file’s name.
+If a copy of the active edition was renamed, specify `--variant`. Use
+`--with-cover` for a PDF built with a cover. Opening and exporting PDFs uses
+`qpdf` and Poppler on the host. Docker builds include both tools.
+
+Drag a song vertically or press ↑ or ↓ to move it within the available space.
+Shift plus an arrow moves it in larger steps. When a song reaches the bottom
+of the left page, its remaining lines continue at the top of the right page
+if they fit. Pull the song back up to bring lines back to the left. Leave room
+on the right by moving its first song down if needed. The title and the
+opening lyric line stay together on the page where the song starts.
+
+For **Zbožnej draft work**, launch the active edition and use **Save layout**.
+Keep `zboznej/editions/<year>.placements.json` with the sources so the normal
+build can apply the offsets after typesetting. **Download editable PDF** makes
+a standalone snapshot of the current draft. A session opened with `--pdf`
+exports a separate copy.
+
+For **Nezbožnej print work**, use **Download PDF copy** and archive the approved
+copy. Before sending it to the printer, review the affected spreads and verify
+the contents and song start pages against the printed edition. Use the existing
+edition and version process if the copy becomes a new release. Your browser’s
+download settings determine whether it asks where to save the copy.
+
+### Printed editions
+
 The `overrides/` directory holds build-time layout modifications for
 already-printed editions (invisible spacing, placeholder songs, etc.).
 During build, an override file takes precedence over the matching `songs/`
-file. New editions start without overrides; they are created only during
-final layout fine-tuning before print.
+file. Keep the existing overrides for the printed Nezbožnej edition. Empty
+verses and chords there become part of the typeset song and use space in the
+editor too. The editor applies placements after typesetting. For new editions,
+keep song content in `songs/` and use saved placements for spacing and gutter
+adjustments. After changing lyrics, overrides, or TeX layout, reopen the draft
+and review its adjusted spreads. A changed line count or page break can move
+the intended split, even when the saved placement still fits.
 
 ## Known issues (Nezbožnej)
 

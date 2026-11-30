@@ -3,6 +3,7 @@
 \else
   \penalty -10000
 \fi
+\ifdefined\SongbookSpreadLayout\directlua{spread_layout.finish()}\fi
 \output={\plainoutput}%
 {%
 \def\InnerMargin{1cm}%
