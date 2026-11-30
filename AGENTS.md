@@ -44,7 +44,8 @@ current_editions.txt   →   build_songbook.py --all
 
 Three columns: `variant edition version`.  The version appears on the
 title page (via generated `version.tex` → `\SongbookVersion`) and in
-the output PDF filename.  Bump version when rebuilding.
+the output PDF filename. Bump version when rebuilding, except for the
+unpublished Zbožnej draft. Use the version in its [working notes](zboznej/TODO.md).
 
 ## Nezbožnej changelog
 

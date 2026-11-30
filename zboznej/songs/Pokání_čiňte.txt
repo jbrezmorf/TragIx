@@ -14,7 +14,7 @@ K: MV MZ AD
 
 2: /: Kdo věří v Boha, obdržel život věčný, :/ /: Ježíš je život věčný. :/
 
-3: /: Poznáze pravdu - pravda vás osvobodí, :/ /: Ježíš vás osvobodí. :/
+3: /: Poznáte pravdu - pravda vás osvobodí, :/ /: Ježíš vás osvobodí. :/
 
 4: /: Poznáte lásku - láska vás promění, :/ /: Ježíš vás osvobodí. :/
 

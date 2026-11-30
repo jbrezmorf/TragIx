@@ -6,7 +6,7 @@ ZC: 214
 E: 2007, 2012, 2026
 K: MV AD
 
-1: (G)Otevřete brány hrdeb (G7)kamenných, 
+1: (G)Otevřete brány hradeb (G7)kamenných, 
 +(C)otevřete brány hradeb (Gdim)srdcí svých, 
 (G)otevřete, (Hm)aby (Am)mohl (D4)dál.(D7)
 (G)Nechte všeho, nechte obav, (G7)starostí, 
@@ -22,5 +22,5 @@ to kvůli (G)Krá(G7)li, (C)Krá(Gdim)li,
 +posilněte klesající kolena, 
 otevřete, aby mohl dál.
 Není doba spánku, je čas nabrat sil, 
-+pominula nos a den se přiblížil, 
++pominula noc a den se přiblížil, 
 připravujte cestu, aby vejít mohl slávy Král.

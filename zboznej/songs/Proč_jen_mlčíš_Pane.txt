@@ -7,7 +7,7 @@ E: 2012, 2026
 K: PU
 
 R: (Am)Proč (G)jen (F)mlčíš, Pa(E7)ne, 
-   +(Am)když zloba (Dm)lidská život (E7)máří?
+   +(Am)když zloba (Dm)lidská život (E7)maří?
    (Am)Proč (G)se (F)nezasta(E7)ne (Am)prav(F)dy (G7)tvá (Am)moc?
 
 1: (F)Když tě jako (G)lotra zatý(Am)kali(Am7),
@@ -33,4 +33,4 @@ R: (Am)Proč (G)jen (F)mlčíš, Pa(E7)ne,
 5: Vidím, že kříž neznamená krach tvůj,
    +otevírá bránu vzkříšení,
    v tobě najdu sílu unést kříž svůj,
-   +kříž je pevné víry znemaní.
+   +kříž je pevné víry znamení.
