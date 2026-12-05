@@ -10,6 +10,7 @@ Zatím žádné změny pro další vydání.
 
 - **Přibyly 3 písně** – *Mám ráda kytky*, *Pletenka* a *Skautka, jak má být*. Dodatek z listopadu 2026 začíná na straně 146.
 - **Čísla stran** – v prvním tisku byla různě vysoko a na levých stranách se občas ořízla. Teď jsou v pevné výšce u spodního okraje. Všech 228 původních písní začíná na stejných stranách jako v prvním tisku. [Poznámky k opravě](https://github.com/pepa-husek/TragIx/blob/51ad7262fd018e52eff4ffd9c856e77d7659244f/Oggy_notes.txt)
+- **Rozložení na dvojstranách** – u písní *Antarktida*, *Černá díra*, *Hlídač krav*, *Holky z naší školky*, *Soudný den*, *Taši delé* a *Už to nenapravím* je přechod z levé strany na pravou nově mezi slokami nebo před refrénem. U *Táborové ukolébavky* se rozložení upravilo tak, aby celá píseň zůstala na straně 113.
 - **PDF** – na písně včetně dodatku se dá přejít kliknutím v rejstříku. Číslo verze je na titulní straně. [Vydání 2025.5](https://github.com/pepa-husek/TragIx/releases/tag/nezboznej-2025.5)
 - **Vodácká holka** – upraveno, na kterých slabikách se mění akordy v první sloce a refrénu.
 - **Už to nenapravím** – u opakovaného „zadní otevřená“ se hrají akordy G a E7.
