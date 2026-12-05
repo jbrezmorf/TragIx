@@ -1,43 +1,41 @@
 # Nezbožnej – co se změnilo
 
-Máte tištěný zpěvník z roku 2025? Opravy najdete v přehledu [vydání 2025.3](#20253-oproti-tištěné-20251). Připravované opravy a nový dodatek jsou v části [Rozpracováno](#rozpracováno).
+Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěné 2025.1](#20255-oproti-tištěné-20251) najdete všechny změny od prvního tisku.
 
 ## Rozpracováno
 
-Změny od vydání 2025.3.
+Zatím žádné změny pro další vydání.
 
-- **Kopie PDF** – v editoru lze posunout skladby nebo přenést poslední řádky na protější stranu. Staženou kopii lze znovu otevřít v editoru.
+## 2025.5 oproti tištěné 2025.1
 
-- **Přibyly 3 písně** – *Mám ráda kytky*, *Pletenka* a *Skautka, jak má být*. Dodatek z listopadu 2026 začíná na straně 146, kde dřív bylo jen číslo strany. Písně z dodatku jsou i v rejstříku.
-- **Obálka** – obálka se znakem Ichthys je samostatně. Volba `--with-cover` ji přidá na začátek PDF i s prázdnou vnitřní stranou.
-- **Strany písní** – při přípravě PDF se kontroluje, že všech 228 původních písní začíná na stejných stranách jako v tištěné 2025.1.
+- **Přibyly 3 písně** – *Mám ráda kytky*, *Pletenka* a *Skautka, jak má být*. Dodatek z listopadu 2026 začíná na straně 146.
+- **Čísla stran** – v prvním tisku byla různě vysoko a na levých stranách se občas ořízla. Teď jsou v pevné výšce u spodního okraje. Všech 228 původních písní začíná na stejných stranách jako v prvním tisku. [Poznámky k opravě](https://github.com/pepa-husek/TragIx/blob/51ad7262fd018e52eff4ffd9c856e77d7659244f/Oggy_notes.txt)
+- **PDF** – na písně včetně dodatku se dá přejít kliknutím v rejstříku. Číslo verze je na titulní straně. [Vydání 2025.5](https://github.com/pepa-husek/TragIx/releases/tag/nezboznej-2025.5)
 - **Vodácká holka** – upraveno, na kterých slabikách se mění akordy v první sloce a refrénu.
 - **Už to nenapravím** – u opakovaného „zadní otevřená“ se hrají akordy G a E7.
-- **Šurean** – doplněn kapodastr na 3. pražci.
+- **Šurean**, str. 113 – doplněn kapodastr na 3. pražci a posunuty změny akordů ve slově „zapadá“.
 - **Přehled kytarových hmatů** – opraveny hmaty pro Fmaj a Am, doplněn hmat pro Hm7 s basem fis.
 - **Názvy písní** – opraveny názvy *Dva roky prázdnin* a *Chodím po Broadwayi*. Zápis „Broadwayi“ je opravený i v textu.
-- **Banána**, **Hudsonský šífy**, **Zatracenej život**, **Povídej** a **Trpasličí svatba** – opraveny zápisy „tramvaj“, „nepřekládal“, „zavětřil“, „po mně“ a „Mendelssohnka“.
-- **Marie** a **Antarktida** – doplněna mezera ve spojení „(k) tulení“ a upraven zápis „jak to, že“.
-- **Arizona**, **Co z tebe bude** a **Lokomotiva** – číslovky se píšou zvlášť jako „dvě stě“, „sto pěti“ a „sto padesáti“. V písních **Když mě brali za vojáka** a **Rodné údolí** je nově „na shledanou“.
-- **Take Me Home, Country Roads** – zapsáno „growing“ a doplněn člen „a“ ve spojení „I get a feeling“.
-- **Ukolébavka** – ve druhé sloce doplněno „se“ ve spojení „kéž by se vám to splnilo“.
-- **Písně ze starších vydání** – opraveny zápisy „Sklenici“ v *Lodi John B.*, „dřevorubců“ ve *Slabochu Benovi*, „Tichounce“ a „dobré vůle“ v *Bim Bam* a „abnormální“ v *Když je v Praze hic*.
-- **Další opravy ve starších písních** – ve *V buši* je opraveno jméno Jacques Cousteau a mezera za čárkou. V *Bossama s fousama* je opraveno „půl“ a v *Třech tambořích* je redakční poznámka převedená na komentář.
 
-## 2025.3 oproti tištěné 2025.1
+<details>
+<summary>Opravy textů a zápisu</summary>
 
-- **PDF** – v rejstříku se dá kliknutím přejít na písničku. Číslo verze je na titulní straně i v názvu souboru. [Vydání 2025.3](https://github.com/pepa-husek/TragIx/releases/tag/songbooks-2026-11-23)
-- **Čísla stran** – v prvním tisku byla různě vysoko a na levých stranách se občas ořízla. Teď jsou v pevné výšce u spodního okraje. Všech 228 písní začíná na stejných stranách jako v tisku. [Poznámky k opravě](https://github.com/pepa-husek/TragIx/blob/51ad7262fd018e52eff4ffd9c856e77d7659244f/Oggy_notes.txt)
-- **Antarktida**, str. 6 – „na škodu nikdy není“ → „na škodu není“.
+- **Antarktida**, str. 5–6 – upraven zápis „jak to, že“ a zkráceno „na škodu nikdy není“ na „na škodu není“.
+- **Arizona**, **Co z tebe bude** a **Lokomotiva** – opraven zápis číslovek „dvě stě“, „sto pěti“ a „sto padesáti“.
+- **Banána**, **Hudsonský šífy**, **Povídej**, **Trpasličí svatba** a **Zatracenej život** – opraveny zápisy „tramvaj“, „nepřekládal“, „po mně“, „Mendelssohnka“ a „zavětřil“.
 - **Hallelujah**, str. 34 – doplněno šest apostrofů, které se ve třetí a čtvrté sloce netiskly.
 - **Jaro**, str. 45 – „My čekaly“ → „My čekali“.
+- **Když mě brali za vojáka** a **Rodné údolí** – opraveno „na shledanou“.
+- **Marie** – doplněna mezera za vsuvkou „(k)“.
 - **Mršina**, str. 73 – doplněna mezera za lomítkem před „stál jsem“.
 - **Orlice**, str. 83 – „bílím praporem“ → „bílým praporem“.
-- **Šurean**, str. 113 – posunuty změny akordů ve slově „zapadá“.
 - **Táborová ukolébavka**, str. 113 – „všichni je vítají“ → „všichni mě vítají“.
+- **Take Me Home, Country Roads** – zapsáno „growing“ a doplněn člen „a“ ve spojení „I get a feeling“.
 - **Tři bratři**, str. 121 – „smutné jde zvěst“ → „smutná jde zvěst“.
+- **Ukolébavka** – ve druhé sloce doplněno „se“ ve spojení „kéž by se vám to splnilo“.
 - **Válka růží**, str. 129 – „Sť“ → „Ať“.
-- Příprava PDF se zrychlila vypnutím zbytečně podrobného výpisu.
+
+</details>
 
 Známé potíže se značkami opakování a zalomením slok jsou zaznamenané u zpěvníku. [Známé nedostatky](../README.md#known-issues-nezbožnej)
 
