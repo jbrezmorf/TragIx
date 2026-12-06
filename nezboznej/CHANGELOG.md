@@ -4,7 +4,67 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
-Zatím žádné změny pro další vydání.
+- **Každý ráno** – V první sloce posunut akord A na „čerta“, před refrénem posunuty oba akordy E na „sko“. Upraveny čárky a mezery u akordů v refrénu.
+- **Kapr** – Ve druhé sloce doplněna čárka před oslovením „kapře milý“.
+- **Já budu chodit po špičkách** – V první sloce opraveno „oči“ na „pusu“ a posunut akord G na „a“. V refrénu posunut akord A na „dím“ a ve druhé sloce doplněna čárka po „spíš“.
+- **Jožin z bažin** – Na konci první sloky před refrénem opraven akord G na G7.
+- **Jednou mi fotr povídá** – V první sloce doplněny čárky kolem oslovení „hochu“.
+- **Jdou po mně, jdou** – Ve druhé sloce opraveno „na to“ na „nato“ a v posledním refrénu „klofli“ na „klofly“.
+- **Jdem zpátky do lesů** – Ve třetí sloce upraven zápis „na mne“ na „na mě“.
+- **Jasná zpráva** – Doplněny čárky ve výčtu „starší, menší, sám“ a v poslední sloce.
+- **Jaro** – Doplněny čárky po „rozjel“, před „než se vítr utišil“ a po „spěchá“. Odstraněna dvojitá mezera u „hladoví“.
+- **Jarmila** – V první sloce opraveno „mně“ na „mě“, ve čtvrté doplněno „si“ a ve třetí upraven zápis přímé řeči.
+- **Húsličky** – Doplněn akord E na prvním „poválané“, ve třetí sloce opraveno „vjac“ na „vjéc“.
+- **Hvězda na vrbě** – V první sloce opraveno „na vrbě“ na „na větvi“, ve druhé „někdy“ na „přesto“.
+- **Hráz** – V závěru první sloky opraven akord D na D7, na začátku třetí sloky „náhlé“ na „náhle“.
+- **Hrobař** – V šesté sloce upravena mezera u akordu G před „a tvůj pláč“.
+- **Holubí dům** – V refrénu doplněny otazníky a upraveny začátky vět.
+- **Holky z naší školky** – V první sloce doplněna čárka po „Mančí“, ve druhém a třetím refrénu odstraněny nadbytečné čárky.
+- **Ho ho Watanay** – Doplněny čárky v první a čtvrté sloce a v refrénu.
+- **Hlídej lásku skálo má** – Doplněny čárky v obou slokách a refrénu.
+- **Hlídač krav** – Doplněny čárky v první, druhé a třetí sloce.
+- **Hey Jude** – V prvním refrénu posunuty akordy D7/F♯ na „world“ a D7 na „upon“. Doplněny čárky u oslovení a upravena mezera u akordu C.
+- **Hercegovina** – V páté sloce doplněna čárka po „Hercegovina“, v osmé opraveno velké písmeno ve slově „Turkyně“.
+- **Hallelujah** – V první sloce upraveny mezery u akordů nad slovy „David“, „pleased“, „goes“ a „major“.
+- **Frenky Dlouhán** – V refrénu opraveno velké písmeno ve jménu Frenky Dlouhán.
+- **František** – V první sloce doplněna čárka před „když umírala“.
+- **Farao** – V šesté sloce upraven zápis zvolání „Stůj!“.
+- **Eště som sa neoženil** – Ve druhé sloce opraveno „vesele“ na „veselie“ a velké písmeno na začátku věty. V první sloce doplněna čárka po „neoženil“.
+- **Ezop a brabenec** – V úvodu odstraněna čárka po „čemu“, ve druhé sloce doplněna čárka před „ať“.
+- **Elektrický valčík** – V refrénu po slově „silný“ opraven akord H na Hm.
+- **Džungle ztichla** – Ve všech třech slokách odstraněny nadbytečné čárky.
+- **Dělání** – Na „Žal se“ opraven akord Em na G, po prvním „lék“ v refrénu doplněn D7 a v úvodu upravena interpunkce.
+- **Dva roky prázdnin** – V prvním refrénu odstraněny čárky po „neleká“ a „nám“, ve druhém doplněna čárka před „až“.
+- **Dokud se zpívá ještě se neumřelo** – V první sloce doplněno „ale“ před „dokud se zpívá“ a ve všech slokách upraveny čárky.
+- **Dezertér** – V první sloce doplněny čárky kolem oslovení „má milá“ v obou opakováních.
+- **Dej mi víc své lásky** – Ve slokách i refrénu sjednocen zápis zpívaného „aú“.
+- **David a Goliáš** – Po slově „saně“ v úvodu opraven G na G7. V pokračování opraveny tvary „zla natropí“, „pštrosi“ a „všemi“, doplněna interpunkce.
+- **Darmoděj** – Ve druhé sloce doplněno „ano“ před „to je Darmoděj“, ve druhém refrénu posunut E7 ze slova „dnům“ na „vyhýbá“.
+- **Což se mně má milá** – Ve třetí sloce opraveno „kuželík“ na „kuželíček“. Ve druhé a třetí sloce doplněna interpunkce.
+- **Co z tebe bude** – V první sloce posunut akord C na „budu“, v refrénu C na „milovat“ a Dm na „poznat“. Upraveny čárky v textu a mezera u Dm.
+- **Co jsem měl dnes k obědu** – V první sloce a refrénu posunuty akordy A7 a H7 na „k obědu“, upraveny čárky v úvodu. V šesté sloce opraveny mimo jiné tvary „hráchu“, „Holomóc“, „Pompadour“ a „tetka“.
+- **Chvíle** – Upraveny čárky v první, druhé a čtvrté sloce a v refrénu.
+- **Chodím po Broadwayi** – Sjednoceny čárky mezi slabikami v refrénu.
+- **Chajda** – V obou opakováních první řádky doplněn akord D u „stojí“. Opraveno „svojí“ na „svoji“ a doplněny čárky u oslovení.
+- **Cesta** – Ve třetí sloce opraveno „prstu“ na „prstů“. Ve druhé a čtvrté sloce a v refrénu upraveny čárky.
+- **Carpe diem** – Doplněno „a“ před „půjdu“ a „tak“ na začátku druhé sloky. Ve třetí sloce opraveno „a já nemám“ na „a nemám“.
+- **Buráky** – Na prvním „hou“ v refrénu doplněn akord D.
+- **Brej den** – V první sloce posunut akord G7 na „chápu“. Ve druhé sloce opraveno „piksly“ na „piksle“.
+- **Bratříčku, zavírej vrátka** – V první sloce u „vojáci“ a v otázce na konci prvního refrénu opraven akord H na H7.
+- **Bonsoir mademoiselle paris** – V textu opraven zápis názvů „Sacré-Cœur“ a „Saint-Michel“ a doplněna čárka po „oh“.
+- **Bodláky ve vlasech** – V mezihře posunuty akordy G a C na začátky slov „zbytečně“ a „slova“. Ve čtvrté sloce doplněna čárka před „že“.
+- **Bláznova ukolébavka** – Ve druhé sloce opraveno „bláznů“ na „bláznům“.
+- **Bim Bam** – V posledním řádku refrénu opraven akord D na A na konci slova „hráli“.
+- **Barbora píše z tábora** – opraveny tvary „vybíjendu“ a „plavkách“ a interpunkce. V závěru opraven Em na Em7.
+- **Babička Mary** – opraveno „Polnice“, pořadí slov „křepce hřebce“ a závěrečné „Stoletou Mary“. V první sloce doplněn Dm a posunut E7, před druhou slokou opraven E na E7.
+- **Až vzlétnou ptáci** – ve druhé sloce opraveno „vzpomínka mi“, ve čtvrté „sníh dětství“ a doplněny čárky.
+- **Až se k nám právo vrátí** – doplněna čárka před „až se narovnám“.
+- **Arizona** – v první sloce opraveno „Colorédem“ na „Colorádem“.
+- **Antarktida** – upraveny čárky v refrénu a slokách, akord D v první sloce posunut na začátek slova „si“.
+- **Ani k stáru** – opraven zápis spojovníku ve slově „chcete-li“ v refrénu.
+- **Andělská** – odstraněny čárky ze spojení „za teskné písně“ ve druhé sloce.
+- **Amnestie** – akord Fm v první sloce posunut na poslední slabiku slova „nedožije“.
+- **Amazonka** – v refrénech opraveno „barvu“ na „barvou“ a „z paneláků“ na „z paneláku“.
 
 ## 2025.5 oproti tištěné 2025.1
 

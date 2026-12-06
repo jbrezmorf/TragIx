@@ -6,9 +6,9 @@ ZC:
 E: 2007, 2012, 2025
 K:
 
-1: (D)Když jsem byl malý říkali mi naši: 
+1: (D)Když jsem byl malý, říkali mi naši:
     \uv{Dobře se uč a jez chytrou kaši,
-   (G)až jednou vyrosteš (A7)budeš doktorem (D)práv.} (A7)
+   (G)až jednou vyrosteš, (A7)budeš doktorem (D)práv.} (A7)
 
    \uv{(D)Takový doktor sedí pěkně v suchu, 
    bere velký peníze a škrábe se v uchu.}
@@ -20,16 +20,16 @@ R: Já chci (D)mít čapku s bambulí nahoře, jíst kaštany, mýt se v lavoře
    (G)pam padada(A7)dam padap pa(D)dám.
 
 2: K vánocům mi kupovali hromady knih,
-   co jsem ale vědět chtěl to nevyčet jsem z nich
+   co jsem ale vědět chtěl, to nevyčet jsem z nich
    nikde jsem se nedozvěděl, jak se hlídají krávy.
    
    Ptal jsem se starších a ptal jsem se všech,
    každý na mě hleděl jako na pytel blech,
    každý se mě opatrně tázal na moje zdraví.
 
-3: Dnes už jsem starší a vím co vím, 
+3: Dnes už jsem starší a vím, co vím,
    mnohé věci nemůžu a mnohé smím
-   a když je mi velmi smutno lehnu si do mokré trávy.
+   a když je mi velmi smutno, lehnu si do mokré trávy.
 
    S nohama křížem a s rukama za hlavou, 
    koukám nahoru na oblohu modravou,

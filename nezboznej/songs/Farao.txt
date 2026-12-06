@@ -33,7 +33,7 @@ R2: /: Měl Mojžíš svobodu rád, měl rád, měl rád
        a nechtěl se svobody vzdát, to na žádnej pád. :/
 
 6: Říkali mu Mojžíš a jako lodivod vedl k moři národ svůj,
-   za ním se vojsko dalo na pochod a Farao volal \uv{stůj!}
+   za ním se vojsko dalo na pochod a Farao volal: \uv{Stůj!}
 
 7: Co udělal Mojžíš? Holí udeřil, vlny se zvedly v mocný val,
    na jednom břehu Mojžíš byl, na druhém zuřil král.

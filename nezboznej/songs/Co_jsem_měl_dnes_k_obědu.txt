@@ -6,11 +6,11 @@ ZC:
 E: 2007
 K:
 
-1: (E)Představte si, (A7)představte si (E)co, jsem měl dnes k (A7)obědu,
+1: (E)Představte si, (A7)představte si, (E)co jsem měl dnes (A7)k obědu,
 (E)představte si, (A7)představte si, (D7)co jsem měl dnes k obědu: 
-(G)Knedlíky (A7)se zelím,(D7) se zelím (G)kyselým. 
+(G)Knedlíky (A7)se zelím, (D7)se zelím (G)kyselým.
 
-R: (H7)To koukáte, (E)to koukáte, (A7)co jsem měl dnes k (H7)obě(E)du.
+R: (H7)To koukáte, (E)to koukáte, (A7)co jsem měl dnes (H7)k obě(E)du.
 
 2: + pak jsem jed u stolu kdo ví co v rosolu.
 
@@ -20,17 +20,17 @@ R: (H7)To koukáte, (E)to koukáte, (A7)co jsem měl dnes k (H7)obě(E)du.
 
 5: + škubánky maštěný baštil jsem jak praštěný.
 
-6: + uzený na hrachu, střílel jsem ho na bráchu,
+6: + uzený na hráchu, střílel jsem ho na bráchu,
    jeseter na kmíně, koupil jsem ho v Londýně,
    buchtičky se šodó, zapíjel jsem je vodó,
    borůvky na sádle, našel jsem je ve prádle,
    pirožky, blinčiky, kartofěly, svinčiky,
-   co je moc, to je moc, syrečky from Olomóc,
-   na chlebě romadur od madam de Pompadur,
-   špenátovou konzervu, teď to všechno rozervu,
-   vařené bravčové, zožrali ho bačové,
+   co je moc, to je moc, syrečky from Holomóc,
+   na chlebě romadur od madam de Pompadour,
+   špenátovou konzervu, teďka všechno rozervu,
+   vařené bravčové, sežrali ho bačové,
    žinčica z Levoče, zná ji každý Jihočech,
-   koprovou vod dna dala teta hodná,
+   koprovou vode dna dala tetka hodná,
    zaječí pysky zapíjel jsem whisky,
    kuní ocas na špeku, přinesli mě od Fleků,
    kuřata smažený, ale už bez Mařeny.

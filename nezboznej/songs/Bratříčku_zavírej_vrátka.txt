@@ -7,7 +7,7 @@ E: 2007, 2012, 2025
 K:
 
 1: (Em)Bratříčku, nevzlykej, to nejsou (G)bubáci, 
-  (D)vždyť už jsi velikej, to jsou jen (H)vojáci,
+  (D)vždyť už jsi velikej, to jsou jen (H7)vojáci,
    (C)přijeli v hranatých železných maringot(H)kách.
 
    Se slzou na víčku hledíme na sebe, 
@@ -17,7 +17,7 @@ K:
 R: (Em)Prší (Hm)a  (Em)venku (Hm)se  (Em)setmě(Hm)lo, (Em) (Hm)
    (Em)tato (Hm)noc (Em)nebu(Hm)de (Em)krátká, (Hm) (Em) (Hm)
    (Em)berán(Hm)ka (C)vlku (Hm)se (Em)zachtělo, 
-   (C)bratříč(Em)ku, (Em)zavřel jsi (H)vrátka?
+   (C)bratříč(Em)ku, (Em)zavřel jsi (H7)vrátka?
 
 2: Bratříčku, nevzlykej, neplýtvej slzami, 
    nadávky polykej a šetři silami,
