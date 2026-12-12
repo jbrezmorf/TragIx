@@ -15,7 +15,7 @@ K:
    Jémi(C)ne. Všechno (E)zlý jednou pomine.
    Tak (F)Marie. (G) Co ti (C)je?
 
-2: Vše(C)mocné. Jsou lo(E)utkařovi prsty.
+2: Vše(C)mocné. Jsou lo(E)utkařovy prsty.
    Ať jsou (F)tenký nebo tlustý. Občas (G)přetrhají nit.
 
    A to pak (C)jít. A nemít (E)nad sebou svý jistý.

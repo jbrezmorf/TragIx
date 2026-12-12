@@ -4,7 +4,21 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
-Zatím žádné změny pro další vydání.
+- **Arizona** – Oprava pomocného slovesa „jsem“.
+- **Bedna od Whisky** – Oprava skloňovaného jména Bill.
+- **Bonsoir mademoiselle paris** – Oprava francouzského názvu bulváru.
+- **Dezertér** – Oprava překlepu „šavleva“ na „šavlema“.
+- **Dva Havrani** – Velké písmeno na začátku přímé řeči.
+- **Eště som sa neoženil** – Velké písmeno na začátku nové věty.
+- **Hlídač krav** – Velké počáteční písmeno v názvu svátků.
+- **Jdou po mně, jdou** – Oprava zápisu časového příslovce „nato“., Oprava shody příčestí s ženským podmětem.
+- **Marie** – opraven zápis „utkařovi“ na „utkařovy“.
+- **Měli jsme se potkat dřív** – opraven zápis „najednou si tu“ na „najednou jsi tu“.
+- **Oh, freedom** – opraven zápis „I d“ na „I'd“, opraven zápis „I d“ na „I'd“.
+- **Přítel** – opraven zápis „v(E)nás“ na „v (E)nás“, opraven zápis „nam“ na „nám“, opraven zápis „dni“ na „dní“.
+- **Slavíci z Madridu** – opraven zápis „ at mi“ na „ ať mi“.
+- **Trh ve Scarborough** – opraven zápis „pro mně“ na „pro mě“.
+- **Těšínská** – opraven polský zápis příjmení Kamińskich.
 
 ## 2025.5 oproti tištěné 2025.1
 
