@@ -4,6 +4,32 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
+- **Amazonka** – v závěrečném refrénu opraveno „z paneláků“ na „z paneláku“.
+- **Andělská** – Oprava zpívané koncovky na „nadechnem“.
+- **Až se k nám právo vrátí** – Obnovení doloženého začátku verše „Já nechci už kývat“.
+- **Babička Mary** – Obnovení slovosledu „křepce hřebce“., Obnovení přívlastku „Stoletou“ v závěru.
+- **Carpe diem** – Doplnění spojky před „půjdu“., Doplnění úvodního „Tak“ ve druhé sloce., Doplnění „už“ ve třetí sloce., Vypuštění nadbytečného zájmena „já“.
+- **Cesta** – Oprava zpívané koncovky ve slově „prstů“.
+- **Cizinec** – Úprava koncovky na „každý“., Úprava koncovky na „každém“.
+- **Dokud se zpívá ještě se neumřelo** – Doplnění úvodního „ale“ v první sloce.
+- **Hallelujah** – Opravit spojení krásy a měsíčního světla.
+- **Hey Jude** – Použít jednotné číslo shoulder v prvním mezizpěvu., Použít jednotné číslo shoulder ve druhém mezizpěvu., Opravit závěr čtvrté sloky na you begin.
+- **Holubí dům** – Oprava přívlastku na „roubenou“., Odstranění nadbytečného „jen“ v refrénu.
+- **Hráz** – Oprava spojovacího výrazu ve druhé sloce.
+- **Húsličky** – Oprava nářečního výrazu na konci třetí sloky.
+- **Jdem zpátky do lesů** – Obnovení doloženého příslovce „zrovna“., Úprava zájmena podle shodných přepisů., Doplnění spojky před „jestli“.
+- **Jdou po mně, jdou** – Obnovení slovesa „být“ v závěrečném refrénu.
+- **Johanka** – Opravit začátek refrénu., Obnovit doloženou zpívanou koncovku.
+- **Když jde malý bobr spát** – Oprava jména ve druhém refrénu.
+- **Když je v Praze hic** – Oprava doprovodu vypravěče ve druhé sloce.
+- **Když mě brali za vojáka** – Doplnění zájmena před akord Dm., Doplnění zájmena ve třetí sloce., Doplnění spojky v páté sloce., Doplnění spojky před závěr páté sloky., Obnovení zpívané koncovky přídavného jména., Doplnění spojky před závěr šesté sloky., Oprava označení vojáka v poslední sloce.
+- **Když náš táta hrál** – Obnovení doložené návaznosti ve čtvrté sloce.
+- **Kozel** – Oprava začátku třetí sloky na „Zapískal vlak“.
+- **Orlice** – „pyruších“ změněno na „pěvuších“.
+- **Pletenka** – „semletý mých myšlenek vál“ změněno na „semletých mých myšlenek pár“.
+- **Trh ve Scarborough** – „šípový“ změněno na „šípkový“.
+- **Čerešně** – „házali“ změněno na „hádzali“.
+
 - **A pak** – doplněna tečka za větou „zavládne klid“ ve druhé sloce.
 - **Amnestie** – ve druhé sloce doplněna čárka za „Koukám“.
 - **Andělská** – Doplnění čárky před „kam“., Oddělení opakovaného slovesa čárkou., Odstranění čárky za předložkou „za“., Odstranění čárky mezi přívlastkem a podstatným jménem., Doplnění čárky před „co“., Oddělení opakované výzvy čárkou i ve třetí sloce.

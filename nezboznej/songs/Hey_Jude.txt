@@ -17,7 +17,7 @@ K:
 +  then you begin to make it better.
  
 R1: (G7)And any time you feel the (C)pain (C/H)hey Jude (Am7)refrain,
-   don't (Am7/G)carry the world (D7/F")upon yo(D7)ur shoulder(G)s
+   don't (Am7/G)carry the world (D7/F")upon yo(D7)ur shoulder(G)
    (G7)for well you know that it's (C) a fo(C/H)ol who (Am7)plays it cool
    by (Am7/G)making his wor(D7/F")ld a lit(D7)tle colder. (G)
    Na na na (G7)na na (D7)na na na na.
@@ -30,13 +30,13 @@ R1: (G7)And any time you feel the (C)pain (C/H)hey Jude (Am7)refrain,
 R2: So let it out and let it in hey Jude begin
    you're waiting for someone to perform with
    and don't you know that it's just you hey Jude you'll do
-   the movement you need is on your shoulders.
+   the movement you need is on your shoulder.
    Na na na na na na na na na.
 
 4: Hey Jude don't make it bad
 +  take a sad song and make it better
    remember to let her under your skin
-+  then you'll begin to make it better
++  then you begin to make it better
    better better better better better oh.
 
 (G)Na na na (F)na na na na (C)na na na na hey (G)Jude ...
