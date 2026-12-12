@@ -4,6 +4,24 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
+- **Amnestie** – v první sloce přesunut Fm na slabiku „je“ ve slově „nedožije“.
+- **Antarktida** – Posunutí akordu D před celou slabiku „si“.
+- **Až se k nám právo vrátí** – Rozložení druhého „vrátí“ na akordy Gm a A.
+- **Bim Bam** – Oprava akordu na druhé slabice „hráli“.
+- **Bodláky ve vlasech** – Posun C na druhou slabiku slova „vlasů“.
+- **Darmoděj** – Posun E7 na začátek slova „vyhýbá“.
+- **Elektrický valčík** – Oprava durového H na mollové Hm v refrénu.
+- **Hallelujah** – Přisunout akord G ke slovu David., Přesunout mezeru před akord Em., Přisunout akord G ke slovu goes., Přesunout mezeru před akord C.
+- **Hey Jude** – Posunout tóniku na první slabiku slova better., Umístit C před přízvučnou slabiku slova remember., Předsunout D7 před slovo start., Posunout G na začátek slova better., Přesunout závěrečné G před slovo shoulder.
+- **Hráz** – Doplnění septimy v závěrečné kadenci.
+- **Jarní kurýr** – Posun akordu C před poslední slabiku slova „Dunění“., Posun akordu Am před slabiku „jích“.
+- **Jarní tání** – Posun akordu D před slovo „zkříží“.
+- **Já budu chodit po špičkách** – Posunout G na začátek spojení „a jdi“., Posunout A na poslední slabiku slova „nevzbudím“.
+- **Každý ráno** – Přesunout D před poslední slabiku slova „jediná“., Umístit Fis moll před začátek druhého oslovení., Přesunout A před začátek slova „životě“., Přesunout G před začátek slova „stejnou“.
+- **Kluziště** – Oprava závěrečného akordu refrénu na C.
+- **Osamělé město** – akord přesunut na nástup doložené slabiky.
+- **Trezor** – akord přesunut na nástup doložené slabiky.
+
 - **Amazonka** – v závěrečném refrénu opraveno „z paneláků“ na „z paneláku“.
 - **Andělská** – Oprava zpívané koncovky na „nadechnem“.
 - **Až se k nám právo vrátí** – Obnovení doloženého začátku verše „Já nechci už kývat“.

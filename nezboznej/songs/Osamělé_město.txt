@@ -9,7 +9,7 @@ K:
 1: Ten (C)den, co vítr (D)listí z města (G)svál, 
 +   můj (C)džíp se vracel, (D)jako by se (Em)bál,
    že (C)asfaltový (D)moře odliv (G)má  
-+   a (C)stáj, že svýho (D)koně nepoz(E)ná.
++   a (C)stáj, že svýho (D)koně nepo(E)zná.
 
 R: Řekni (G)kolik je na světě, kolik je takovejch (D)měst,
    řekni, (Am)kdo by se vracel, když všude je tisíce (Em)cest.
