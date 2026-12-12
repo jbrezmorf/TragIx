@@ -9,11 +9,11 @@ K:
 1: (Am)Štěchovická laguna když dřímá v zadumaném stínu Kordylér,
    (Dm)pirát zkrva(Am)venou šerpu ždímá, (H7)šerif si láduje revol(E)ver.
    (Am)Pikovická rýžoviště zlata čeří se v příboji Sázavy,
-   (Dm)ale zato (Am)krčmářova chata, (E7)křepčí rykem chlapské zába(Am)vy.
+   (Dm)ale zato (Am)krčmářova chata (E7)křepčí rykem chlapské zába(Am)vy.
 
    (G7)Když tu náhle, co se (C)děje, (G7)divný šelest houštím (C)spěje,
    (G7)plch, (G7)skunk, (C)vše (E7)utíká (F)po stráni od (F"dim)Mední(E)ka.
-   (Am)Krčmář zhasne kovbojové ztichnou, zděšen pirát tvář si zakryje,
+   (Am)Krčmář zhasne, kovbojové ztichnou, zděšen pirát tvář si zakryje,
    (Dm)rudé squaw se (Am)chvějí a pak vzdychnou: (H7)\uv{Blíží se k nám postrach prér(E)ie.} (G7)
 
    (C)Mary, babička (D7)Mary, dva kolťá(G7)ky za pasem, nad hlavou (C)točí lasem.
@@ -21,7 +21,7 @@ K:
    
 2: Žádné zuby, z jelenice sukně, ale zato tvrdé bicepsy,
    Mary má vždy slivovici v putně, Toma Mixe strčí do kapsy.
-   Klika cvakla v krčmě dveře letí a babička vchází do dveří,
+   Klika cvakla, v krčmě dveře letí a babička vchází do dveří,
    \uv{Pintu ginu, lumpové prokletí!} bezzubou dásní zaláteří.
 
    Vypiju to jen ve stoje, jdu do volebního boje,

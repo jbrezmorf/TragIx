@@ -17,5 +17,5 @@ K:
 3: /: Smutně chodí světem, hledaj chajdu svojí :/
    /: Tam, kde chajda stála, černá skála stojí :/
 
-4: /: Neplač kamaráde pro tu chajdu malou :/
+4: /: Neplač, kamaráde, pro tu chajdu malou :/
    /: Dřív, než jaro přijde, postavíme novou :/

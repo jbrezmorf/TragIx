@@ -7,11 +7,11 @@ E: 2007, 2012, 2025
 K:
 
 1: (D)Na předměstí (A)stával (D)dům, 
-+   (Gmaj)malý chlapec (A)si tam (Hm)hrával (A)
-   (D)drak co vzlétal (A)k obla(D)kům, 
++   (Gmaj)malý chlapec (A)si tam (Hm)hrával, (A)
+   (D)drak, co vzlétal (A)k obla(D)kům, 
 +   (Gmaj)všechna tajná (A)přání (Hm)znával.
    (G)Draci totiž (A)vždycky (Hm)ví to(A),
-+   (G)co je klukům (A)nejvíc (Hm)líto (A) 
++   (G)co je klukům (A)nejvíc (Hm)líto, (A) 
    (Hm)když musí jít (A)večer (F"4)spát. (F")
 
 2: Jako víno dozrává, 
@@ -35,7 +35,7 @@ K:
    na dlani s tím v dětství tál
 +   i když padal bez ustání,
    den začíná tichou flétnou
-+   chvíli předtím nežli vzlétnou,
++   chvíli předtím nežli vzlétnou
    hejna ptáků ve větvích.
 
 5: = 1.

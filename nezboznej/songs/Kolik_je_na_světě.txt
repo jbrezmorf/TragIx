@@ -13,7 +13,7 @@ K:
    kolik je smutků a hoří, kolik je rozlitých mlék.
 
 R1: (D)Toho i toho je (A)mnoho, (C)lidí a věcí a (G)jmen,
-   (D)jediné slunce je (A)jedno, (A)a to když (Hm) vyjde (G) je (D)den.
+   (D)jediné slunce je (A)jedno, (A)a to když (Hm) vyjde, (G) je (D)den.
 
 3: Kolik je na světě poupat, kolik je na světě knih,
    kolik je jezevčích doupat, kolik je jezevců v nich.
@@ -22,4 +22,4 @@ R1: (D)Toho i toho je (A)mnoho, (C)lidí a věcí a (G)jmen,
    kolik je kluků a holek, kolik je šlapacích kol.
 
 R2: Toho i toho je mnoho, toho i toho je moc,
-   jediné slunce je jedno, a to když zajde je noc.
+   jediné slunce je jedno, a to když zajde, je noc.

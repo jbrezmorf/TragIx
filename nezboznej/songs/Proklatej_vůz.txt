@@ -16,7 +16,7 @@ R: (F)Polykej whisky a (C)zvířenej prach,
    (D7)pak nemusíš se (G7)už rudochů (C)bát.
 
 C: \uv{Georgi, jsem už celá roztřesená, zastav!}
-   \uv{Zalez zpátky do vozu ženo!}
+   \uv{Zalez zpátky do vozu, ženo!}
 
 2: Jen tři bytelný kola ...
 
