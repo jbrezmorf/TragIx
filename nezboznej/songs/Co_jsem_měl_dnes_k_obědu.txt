@@ -6,7 +6,7 @@ ZC:
 E: 2007
 K:
 
-1: (E)Představte si, (A7)představte si (E)co, jsem měl dnes k (A7)obědu,
+1: (E)Představte si, (A7)představte si, (E)co jsem měl dnes k (A7)obědu,
 (E)představte si, (A7)představte si, (D7)co jsem měl dnes k obědu: 
 (G)Knedlíky (A7)se zelím,(D7) se zelím (G)kyselým. 
 
@@ -30,7 +30,7 @@ R: (H7)To koukáte, (E)to koukáte, (A7)co jsem měl dnes k (H7)obě(E)du.
    špenátovou konzervu, teď to všechno rozervu,
    vařené bravčové, zožrali ho bačové,
    žinčica z Levoče, zná ji každý Jihočech,
-   koprovou vod dna dala teta hodná,
+   koprovou vode dna dala tetka hodná,
    zaječí pysky zapíjel jsem whisky,
    kuní ocas na špeku, přinesli mě od Fleků,
    kuřata smažený, ale už bez Mařeny.
