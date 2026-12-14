@@ -7,12 +7,12 @@ E: 2025
 K:
 
 1: Jestlipak (A)vzpomínáš si ještě na ten (E)čas, 
-táhlo nám (D)na dvacet a slunko bylo v(E)nás, 
+táhlo nám (D)na dvacet a slunko bylo v (E)nás, 
 (Hm)vrabci nám jedli z ruky, (D)život šel bez záruky, 
 (A)ale taky bez příkras(E). 
 
 2: Možná, že hloupý, ale krásný byl náš svět, 
-zdál se nam opojný jak dvacka cigaret 
+zdál se nám opojný jak dvacka cigaret 
 a všechna tajná přání 
 plnila se na počkání anebo rovnou hned. 
 
@@ -39,7 +39,7 @@ a my dva jako jeden ze starých reprobeden
 přes moře jak přes potok. 
 
 6: Tvůj děda říkal: ono se to uklidní, 
-měl pravdu, přišla potom spousta malých dni 
+měl pravdu, přišla potom spousta malých dní 
 a byla velká voda vzala nám, co jí kdo dal, 
 tobě i to poslední. 
 
