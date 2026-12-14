@@ -4,6 +4,65 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
+- **A pak** – doplněna tečka za větou „zavládne klid“ ve druhé sloce.
+- **Amnestie** – ve druhé sloce doplněna čárka za „Koukám“.
+- **Andělská** – Doplnění čárky před „kam“., Oddělení opakovaného slovesa čárkou., Odstranění čárky za předložkou „za“., Odstranění čárky mezi přívlastkem a podstatným jménem., Doplnění čárky před „co“., Oddělení opakované výzvy čárkou i ve třetí sloce.
+- **Ani k stáru** – Odstranění nadbytečné mezery za akordem F., Odstranění nadbytečné mezery za akordem Em/G., Spojení částice „-li“ se slovesem bez mezer.
+- **Antarktida** – Odstranění čárky před „naposledy“., Odstranění čárky za „všude“., Doplnění čárky za „Tučňák“., Odstranění čárky před slučovacím „a“., Doplnění čárky před „že“., Doplnění čárky za „Eskymákům“., Odstranění čárky před „a pak“., Doplnění čárky za „sob“.
+- **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“.
+- **Až vzlétnou ptáci** – Doplnění čárky za „hrával“., Doplnění čárky za „drak“., Doplnění čárky za „líto“., Odstranění čárky mezi přísudkem a podmětem.
+- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“.
+- **Barbora píše z tábora** – Přesun čárky před spojku „že“., Doplnění otazníku v závěrečné otázce.
+- **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“.
+- **Bodláky ve vlasech** – Odstranění čárky za slovem „baví“., Odstranění čárky za slovem „zprávy“., Doplnění čárky před „že“., Odstranění čárky za slovem „baví“ v závěrečné sloce.
+- **Buchet je spousta** – Odstranění čárky před přirovnáním., Odstranění čárky mezi podmětem a přísudkem., Oddělení oslovení čárkami.
+- **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“.
+- **Chajda** – Oddělení oslovení „kamaráde“ čárkami.
+- **Chodím po Broadwayi** – Doplnění čárky mezi opakovanými verši., Doplnění čárky za druhým veršem refrénu.
+- **Chvíle** – Odstranění čárky za slovem „loučí“., Odstranění čárky mezi podmětem a přísudkem., Odstranění čárky za „neutíkaj'“.
+- **Což se mně má milá** – Doplnění čárky za oslovením „má milá“., Doplnění tečky před koncem repetice., Doplnění tečky za třetím „jsem“.
+- **Dej mi víc své lásky** – Odstranění čárky za „vlásky“.
+- **Dokud se zpívá ještě se neumřelo** – Doplnění čárky před přístavkem., Doplnění čárky za přístavkem., Doplnění čárky za „zpívá“., Doplnění čárky za „vím“., Doplnění čárky za „zpívá“., Doplnění čárky za „chvílí“., Doplnění čárky za „zpívá“., Oddělení opakovaného „houpe to“., Doplnění čárky za „zpívá“., Oddělení oslovení „Lidi“., Doplnění čárky za „zpívá“.
+- **Dva Havrani** – Odstranění čárky před slučovacím „a“.
+- **Dva roky prázdnin** – Odstranění čárky mezi přísudkem a podmětem., Odstranění čárky před slovem „příletem“.
+- **Elektrický valčík** – Odstranění nadbytečné mezery po čárce.
+- **Ezop a brabenec** – Odstranění čárky ve spojení „čemu že“., Doplnění čárky před vedlejší větou s „ať“.
+- **Eště som sa neoženil** – Doplnění čárky mezi větami úvodního verše., Doplnění čárky za posledním „mele“.
+- **Hlídač krav** – Doplnění čárky po „malý“., Doplnění čárky po „vyrosteš“., Doplnění čárky před „to“., Doplnění dvojtečky před vysvětlením., Doplnění čárky před „co vím“., Doplnění čárky po „smutno“., Odstranění čárky za „hlavou“.
+- **Hlídej lásku skálo má** – Doplnění čárky po „přichází“., Doplnění čárky za „tak“., Uzavření oslovení „skálo má“ čárkou., Doplnění čárky na konci prvního verše refrénu., Doplnění čárky za „pouť“., Doplnění čárky za „plout“., Doplnění čárky před navazujícím „víš“., Doplnění čárky po „víš“., Doplnění čárky po „pojď“., Doplnění čárky po „pohladí“., Doplnění čárky po „nevadí“., Doplnění čárky za „stráni“., Doplnění čárky za „proud“., Doplnění čárky za „obzorem“.
+- **Ho ho Watanay** – Doplnění čárky před oslovením., Oddělení první fráze „kiokena“., Doplnění čárky mezi opakovanými „kiokena“., Uzavření vedlejší věty čárkou.
+- **Jarmila** – Doplnění mezery před přímou řečí.
+- **Jarní kurýr** – Odstranění nadbytečné mezery za akordem F.
+- **Jasná zpráva** – Doplnění čárky na konci předposledního verše.
+- **Jdou po mně, jdou** – Sjednocení čárky v obou refrénech.
+- **Jednou mi fotr povídá** – Oddělit oslovení čárkami., Doplnit čárku před oslovením., Oddělit oslovení v druhém řádku refrénu., Uvést přímou řeč dvojtečkou., Odstranit čárku mezi slovesem a infinitivem.
+- **Já budu chodit po špičkách** – Nahradit dvojitou mezeru čárkou a mezerou.
+- **Kapr** – Oddělit vytčený podmět čárkou., Doplnit čárku před oslovením „kapře milý“.
+- **Každý ráno** – Doplnit čárku před „když“., Doplnit čárku před „když“ v refrénu., Doplnit čárku před „až“., Oddělit vedlejší větu před „já najdu tě“., Doplnit čárku po „ať chceš nebo ne“ v závěru.
+- **Když mě brali za vojáka** – Ukončení otázky před závěrečnou odpovědí.
+- **Kolik je na světě** – Doplnění čárky za „vyjde“ v prvním refrénu., Doplnění čárky za „zajde“ ve druhém refrénu.
+- **Kometa** – Doplnění čárky za „spojuje“., Odstranění čárky za „reliéf“.
+- **Léto s tebou** – upřesněna interpunkce u „rád když“, upřesněna interpunkce u „vychází (E4)tak“, upřesněna interpunkce u „rád když“, upřesněna interpunkce u „sny co se mi budou zdát když“, upřesněna interpunkce u „chvíle které“.
+- **Marnivá Sestřenice** – upřesněna interpunkce u „oknu nemá“.
+- **Měli jsme se potkat dřív** – upřesněna interpunkce u „pohádkám stal“, upřesněna interpunkce u „dřív zdá“, upřesněna interpunkce u „sedmnáct čas“, upřesněna interpunkce u „slibů přísah“.
+- **Nad stádem koní** – upřesněna interpunkce u „blbec když“, upřesněna interpunkce u „kámen co“.
+- **Okoř** – upřesněna interpunkce u „dob co“.
+- **Povídej** – upřesněna interpunkce u „dávno tak“.
+- **Proklatej vůz** – upřesněna interpunkce u „vozu ženo“.
+- **Rána v trávě** – upřesněna interpunkce u „rádi (G)doufal“.
+- **Skládanka** – upřesněna interpunkce u „dávám“.
+- **Stánky** – upřesněna interpunkce u „poznávám jak“.
+- **Ta naše hospoda** – upřesněna interpunkce u „doma já“.
+- **Take Me Home, Country Roads** – upřesněna interpunkce u „roads take“, upřesněna interpunkce u „ginia mountain“.
+- **Taši delé** – upřesněna interpunkce u „slunce co“.
+- **Toulavej** – upřesněna interpunkce u „ku jeden, z“.
+- **Trh ve Scarborough** – upřesněna interpunkce u „kvést tak“.
+- **Ukolébavka** – upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“.
+- **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“.
+- **Valčíček** – upřesněna interpunkce u „ruku pojď půjdeme“, upřesněna interpunkce u „nevadí že“, upřesněna interpunkce u „pouto co“, upřesněna interpunkce u „ti (A7)lásko dát“.
+- **Vlaštovko leť** – upřesněna interpunkce u „Vlaštovko leť“.
+- **Zítra ráno v pět** – upřesněna interpunkce u „jak jsem žil a stejně“.
+
 - **Arizona** – Oprava pomocného slovesa „jsem“.
 - **Bedna od Whisky** – Oprava skloňovaného jména Bill.
 - **Bonsoir mademoiselle paris** – Oprava francouzského názvu bulváru.
