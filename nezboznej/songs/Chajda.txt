@@ -14,7 +14,7 @@ K:
 2: /: Přišla velká voda, vzala chajdu malou :/
    /: Teď dva kamarádi nemaj si kam lehnout :/
 
-3: /: Smutně chodí světem, hledaj chajdu svojí :/
+3: /: Smutně chodí světem, hledaj chajdu svoji :/
    /: Tam, kde chajda stála, černá skála stojí :/
 
 4: /: Neplač, kamaráde, pro tu chajdu malou :/
